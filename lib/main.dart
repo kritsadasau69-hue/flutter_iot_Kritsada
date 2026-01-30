@@ -27,9 +27,7 @@ class _FlutterIoTAwesomeAppState extends State<FlutterIoTAwesomeApp> {
       home: HomeUi(),
       //ตั้งค่า Font หลักในแอปฯ
       theme: ThemeData(
-        textTheme: GoogleFonts.kanitTextTheme(
-          Theme.of(context).textTheme,
-        ),
+        textTheme: GoogleFonts.kanitTextTheme(Theme.of(context).textTheme),
       ),
     );
   }
